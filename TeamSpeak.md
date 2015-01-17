@@ -1,1 +1,0 @@
-#### W tym poradniku dowiesz się wiele informacji dot. zarządzania programem TeamSpeak!
