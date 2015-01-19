@@ -5,4 +5,10 @@ Na początku wybieramy odpowiednik pod nasz system, dostępne:
 
 ![No-img](http://i61.tinypic.com/35jjudk.png)
 
-pracujem!
+Następnie klikamy przycisk **download**. Strona przeniesie nas, abyśmy zaakceptowali licencję. Zaznaczamy pole **I agree** a następnie przycisk **Submit**.
+
+![](http://i58.tinypic.com/nqpttu.png)
+
+Następnie nie zaznaczamy nic z dostępnych opcji. Klikamy  **No thanks, take me to the download**. 
+
+![](http://i58.tinypic.com/2ih8nx1.png)
