@@ -18,3 +18,7 @@ Następnie nie zaznaczamy nic z dostępnych opcji. Klikamy  **No thanks, take me
 
 Pobrany plik otwieramy na komputerze i postępujemy zgodnie z instrukcją.
 
+![](http://i59.tinypic.com/10qx5aq.png)
+
+Następnie wybieramy, czy program ma być zainstalowany na wszystkich profilach na komputerze ( jeśli posiadamy więcej niż 1 profil ). Pierwsza opcja instaluje na program dla **każdego profilu**, a następna instaluje **tylko na profilu, na którym aktualnie jesteśmy**.
+![](http://i57.tinypic.com/21b6djk.png)
