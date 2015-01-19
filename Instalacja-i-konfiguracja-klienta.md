@@ -12,3 +12,9 @@ Następnie klikamy przycisk **download**. Strona przeniesie nas, abyśmy zaakcep
 Następnie nie zaznaczamy nic z dostępnych opcji. Klikamy  **No thanks, take me to the download**. 
 
 ![](http://i58.tinypic.com/2ih8nx1.png)
+
+
+***
+
+Pobrany plik otwieramy na komputerze i postępujemy zgodnie z instrukcją.
+
