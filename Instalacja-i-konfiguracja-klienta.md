@@ -33,3 +33,10 @@ Przechodzimy dalej i wybieramy miejsce na dysku, gdzie ma zostać zainstalowany 
 ***
 
 ### Konfiguracja
+
+Zaczniemy od opisu zakładek w menu programu:
+
+* Connections
+   + s
+
+![](http://i58.tinypic.com/14kjzu9.png)
