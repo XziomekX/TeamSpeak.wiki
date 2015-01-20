@@ -1,6 +1,10 @@
 Teraz dowiesz się, jak zainstalować i skonfigurować klienta programu TeamSpeak3.
 
 
+***
+### Instalacja
+
+
 Na początku wybieramy odpowiednik pod nasz system, dostępne:
 
 ![No-img](http://i61.tinypic.com/35jjudk.png)
@@ -13,9 +17,6 @@ Następnie nie zaznaczamy nic z dostępnych opcji. Klikamy  **No thanks, take me
 
 ![](http://i58.tinypic.com/2ih8nx1.png)
 
-
-***
-
 Pobrany plik otwieramy na komputerze i postępujemy zgodnie z instrukcją.
 
 ![](http://i59.tinypic.com/10qx5aq.png)
@@ -27,3 +28,8 @@ Następnie wybieramy, czy program ma być zainstalowany na wszystkich profilach 
 Przechodzimy dalej i wybieramy miejsce na dysku, gdzie ma zostać zainstalowany program. Domyślnie to miejsce na dysku C. Jeśli mamy dużo wolnego miejsca na tym dysku, to najlepiej go tam zainstalować ;)
 
 ![](http://i61.tinypic.com/9zxcur.png)
+
+
+***
+
+### Konfiguracja
