@@ -1,6 +1,5 @@
 Teraz dowiesz się, jak zainstalować i skonfigurować klienta programu TeamSpeak3.
 
-
 ***
 ### Instalacja
 
@@ -36,7 +35,28 @@ Przechodzimy dalej i wybieramy miejsce na dysku, gdzie ma zostać zainstalowany 
 
 Zaczniemy od opisu zakładek w menu programu:
 
-* Connections
-   + s
+* Connections - Połączenia
+   + Connect - Dzięki temu przyciskowi łączymy się z serwerem
+   + Disconnect from Current - Odłącza nas od serwera, na którym jesteśmy
+   + Disconnect from all - Odłącza nasz od wszystkich serwerów [ Więcej info ]
+   + Server list - Lista serwerów TeamSpeak3
+   + Quit - Zamyka program TeamSpeak3
+* Bookmarks - Zakładki [ Zakładki umożliwiają szybkie połączenie ]
+   + Add to bookmarks - Dodaje server do zakładek
+   + Manage bookmarks - Menager zakładek [ edycja ]
+   + Zakładki [ Dalej będą się wyświetlać dodane zakładki ]
+* Self - Zarządzanie "kontem"
+   + Capture Profile - Przechwytywanie mikrofonu [ w należności od profilu ( Więcej info dalej ) ]
+   + Playback profile - Przechwytywanie głośności [ w należności od profilu ( Więcej info dalej ) ]
+   + Hotkey profile - Skrót profilu
+   + Sound Pack - Ustawienie głosu mówiącego, co aktualnie robimy
+   + Set Away - Ustawia status "AFK" [ Zaraz wracam ]
+   + Activate Mikrophone - Aktywuje mikrofon, gdy jest on wyłączony [ Czytaj + niżej ]
+   + Mute Mikrophone - Wyłącza, wycisza mikrofon
+   + Mute Speakers/Headphones - Wyłącza dźwięk osób mówiących
+   + Change nickname - zmienia nasz nick/pseudonim
+   + Set phonetic nickname - Ustawia fonetyczny nick
+   + Set Avatar - Ustawia nam avatar
+   + Connection Info - Informacja o połączeniu
 
 ![](http://i58.tinypic.com/14kjzu9.png)
