@@ -58,5 +58,31 @@ Zaczniemy od opisu zakładek w menu programu:
    + Set phonetic nickname - Ustawia fonetyczny nick
    + Set Avatar - Ustawia nam avatar
    + Connection Info - Informacja o połączeniu
+* Permissions - Uprawnienia
+   + Server Groups - Grupy ( rangi ) serwerowe
+   + Channel Groups - Grupy (rangi ) na kanale
+   + Channel Groups of client - Grupy klienta na kanale
+   + List all client - Lista wszystkich klientów
+   + Use Privilege Key - Używanie klucza dostępu
+* Tool - Narzędzia
+   + Contacts - Kontakty
+   + Collected URL - Zebrane adresy URL
+   + File Transers - Przesyłane pliki
+   + Invite Buddy - Zaproś kumpla / kolegę
+   + Offline Messages - Wiadomości, które przychodzą do nas gdy jesteśmy offline
+   + Whisper List -
+   + Whisper History -
+   + Client Log - Logi klienta
+   + Ban List - Lista banów na serwerze [ Dostęp zależy od uprawnień na serwerze ]
+   + Complaints List - Lista zgłoszeń użytkowników [ Dostęp zależy od uprawnień na serwerze ]
+   + Server Query Login - Login ServerQuery [ Dostęp zależy od uprawnień na serwerze ]
+   + Server Log - Logi serwera [ Dostęp zależy od uprawnień na serwerze ]
+   + Start Recording - Rozpoczyna nagrywanie
+   + Stop Recording - Zatrzymuje nagrywanie
+* Settings - Ustawienia
+   + Setup Wizard - Kreator konfiguracji
+   + Identities - Identyfikator profili
+   + Plugins - Wtyczki
+   + Options - Opcje [ Opisane daleej ;) ]
 
 ![](http://i58.tinypic.com/14kjzu9.png)
