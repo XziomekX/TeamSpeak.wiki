@@ -83,6 +83,19 @@ Zaczniemy od opisu zakładek w menu programu:
    + Setup Wizard - Kreator konfiguracji
    + Identities - Identyfikator profili
    + Plugins - Wtyczki
-   + Options - Opcje [ Opisane daleej ;) ]
+   + Options - Opcje [ Opisane dalej ]
 
 ![](http://i58.tinypic.com/14kjzu9.png)
+
+***
+### Opcje i ustawienia
+
+[ Aktualnie kilka słów, potem będzie więcej ]
+
+Jeśli chcemy spolszczenie, które pobieramy tutaj [http://addons.teamspeak.com/directory/addon/Translations/Polish-Polski.html]([Kliknij]). Następnie plik langos_pl.qm zawarty w pobranym pliku przenosimy do
+`x:\Program Files (x86)\TeamSpeak 3 Client\translations\`
+lub
+`x:\Program Files\TeamSpeak 3 Client\translations\`
+
+Wyjaśnienie jak tam dotrzeć: **Ten komputer ( lub mój komputer )** następnie **Dysk na którym mamy zainstalowany program ( domyślnie C )** gdy już przejdziemy wybieramy folder **Programy Files** szukamy folderu **TeamSpeak 3 Client** i w nim szukamy **translations** i tam wrzucamy nasz plik.
+Aby wszystko działało odpalamy naszego klienta i wybieramy **Settings** następnie **Options** klikamy **Application** i szukamy w tej zakładce **Language** i tam zmieniamy na język polski.
