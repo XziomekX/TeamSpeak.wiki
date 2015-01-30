@@ -5,7 +5,7 @@ Spis treści:
 
 * [Co to TeamSpeak i jak działa?](https://github.com/XziomekX/TeamSpeak/wiki#co-to-teamspeak)
 * [Instalacja i konfiguracja klienta](https://github.com/XziomekX/TeamSpeak/wiki/Instalacja-i-konfiguracja-klienta)
-* Podstawowa wiedza o serverach TeamSpeak3
+* [Podstawowa wiedza o serverach TeamSpeak3](https://github.com/XziomekX/TeamSpeak/wiki/Podstawowa-wiedza-o-serwerach)
 * Licencje serverów
 * Tworzenie servera
 
@@ -26,5 +26,3 @@ gier. Aby rozmawaić z kimś należy wejść na server a następnie na wybrany k
 
 
 ***
-
-<a name="instalacja-konfiguracja"></a>
